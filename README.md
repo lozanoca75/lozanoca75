@@ -1,6 +1,6 @@
 # Hola, soy Carlos Lozano
 
-Estudiante de Ingeniería en Sistemas de Información en la PUCE, Quito. Me interesa el desarrollo de software.
+Estudiante de Ingeniería en Sistemas de Información en la PUCE, Quito.
 
 ## Proyectos
 
